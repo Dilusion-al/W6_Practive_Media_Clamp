@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+
+/* Media Query */
+
+.box-media {
+    background-color: green;
+    width: 150px;
+    height: 150px;
+    transition: 0.3s;
+}
+
+/* Small screens */
+@media only screen and (min-width: 500px) {
+    .box-media {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+/* Medium screens */
+@media only screen and (min-width: 800px) {
+    .box-media {
+        width: 350px;
+        height: 350px;
+    }
+}
+
+/* Large screens */
+@media only screen and (min-width: 1100px) {
+    .box-media {
+        width: 450px;
+        height: 450px;
+    }
+}
+
+
+
+/* Using Clamp */
+
+.box-clamp {
+    background-color: green;
+    width: clamp(150px, 40vw, 450px);
+    height: clamp(150px, 40vw, 450px);
+}
